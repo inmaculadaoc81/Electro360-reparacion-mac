@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://appletechmac.es/sitemap.xml
+Sitemap: https://electro360.es/sitemap.xml
