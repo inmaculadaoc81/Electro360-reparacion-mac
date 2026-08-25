@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://electro360.es/sitemap.xml
+Sitemap: https://informaticoschamberi.com.es/sitemap.xml
