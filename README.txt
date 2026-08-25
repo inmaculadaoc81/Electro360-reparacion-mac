@@ -1,7 +1,7 @@
 ELECTRO 360 ONE PAGE
 
 Dominio:
-https://informaticoschamberi.com.es/
+https://laboratoriodeelectronica.com.es/
 
 Teléfono SOLO en caja de información:
 +34 919 29 80 50
@@ -64,10 +64,9 @@ REVISIÓN (fixes estándar aplicados):
   el menú de escritorio y en el menú móvil.
 - Ya incluía datos schema.org LocalBusiness; no se ha tocado.
 
-PENDIENTE DE REVISAR:
-- El dominio (https://informaticoschamberi.com.es/, en canonical, og:url,
-  robots.txt, sitemap.xml y JSON-LD) es el MISMO que el usado en el
-  repositorio ToshibaWEB2 (otra marca, ToshibaTech/Dynabook). Dos negocios
-  distintos no pueden compartir la misma home de dominio; no se ha
-  modificado nada hasta confirmar cuál de los dos debe tener este dominio
-  o si Electro 360 necesita uno propio.
+DOMINIO CONFIRMADO POR EL CLIENTE:
+- El dominio original (https://informaticoschamberi.com.es/) coincidía con
+  el usado en el repositorio ToshibaWEB2 (otra marca distinta). El cliente
+  confirmó que el dominio real de Electro 360 es
+  https://laboratoriodeelectronica.com.es/, así que se ha actualizado en
+  canonical, og:url, robots.txt, sitemap.xml y el JSON-LD.
