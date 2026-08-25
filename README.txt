@@ -49,3 +49,25 @@ El correo no aparece visible en la web; solo se utiliza en /api/contacto.
 
 Google Analytics:
 No se proporcionó código para esta web; no se ha añadido ninguno.
+
+REVISIÓN (fixes estándar aplicados):
+- Menú móvil: no existía botón de menú en móvil (.links se ocultaba a
+  partir de 920px sin ninguna alternativa). Añadido botón .menu-btn +
+  desplegable #mobileMenu con los mismos enlaces.
+- Chatbot: el selector [class*="chat-window"] (tanto en CSS como en el
+  script JS de reposicionamiento) coincidía también con
+  chat-window-toggle, pisando su posición. Corregido añadiendo
+  :not([class*="toggle"]) en ambos sitios (CSS y JS).
+- Añadido borde blanco (border:1px solid #fff!important) al botón del
+  chat, en CSS y en el script JS.
+- Añadida sección de contenido SEO propio (#guia "Guía Mac"), enlazada en
+  el menú de escritorio y en el menú móvil.
+- Ya incluía datos schema.org LocalBusiness; no se ha tocado.
+
+PENDIENTE DE REVISAR:
+- El dominio (https://informaticoschamberi.com.es/, en canonical, og:url,
+  robots.txt, sitemap.xml y JSON-LD) es el MISMO que el usado en el
+  repositorio ToshibaWEB2 (otra marca, ToshibaTech/Dynabook). Dos negocios
+  distintos no pueden compartir la misma home de dominio; no se ha
+  modificado nada hasta confirmar cuál de los dos debe tener este dominio
+  o si Electro 360 necesita uno propio.

@@ -24,9 +24,20 @@
     <a href="#datos">Tus datos</a>
     <a href="#recogida">Recogida</a>
     <a href="#cita">Pedir cita</a>
+    <a href="#guia">Guía Mac</a>
     <a href="#contacto">Contacto</a>
     <a class="navcall" href="tel:+34914468503">Atención Telefónica 24 horas 365 días</a>
   </nav>
+  <button class="menu-btn" onclick="document.getElementById('mobileMenu').hidden=!document.getElementById('mobileMenu').hidden" aria-label="Abrir menú">☰</button>
+</div>
+<div id="mobileMenu" class="mobile-menu" hidden>
+  <a href="#modelos">Equipos</a>
+  <a href="#problemas">Qué le pasa</a>
+  <a href="#datos">Tus datos</a>
+  <a href="#recogida">Recogida</a>
+  <a href="#cita">Pedir cita</a>
+  <a href="#guia">Guía Mac</a>
+  <a href="#contacto">Contacto</a>
 </div>
 </header>
 
@@ -198,6 +209,18 @@
 </div>
 </section>
 
+<section class="seo-content" id="guia">
+<div class="wrap">
+  <div class="kicker">Servicio técnico Mac en Madrid</div>
+  <h2 class="title">Reparación independiente de equipos Mac, con diagnóstico antes de decidir.</h2>
+  <div class="seo-text">
+    <p>En Electro 360 somos un servicio técnico independiente especializado en equipos Apple Mac: MacBook Air, MacBook Pro, iMac, Mac mini, Mac Studio y Mac Pro. No dependemos de la marca ni de sus tiempos, por eso podemos centrarnos en resolver el problema concreto de cada cliente en Madrid con la mayor rapidez posible, sin renunciar a explicar con claridad qué le ocurre al equipo.</p>
+    <p>Cada Mac que recibimos pasa primero por un diagnóstico gratuito. Revisamos pantalla, batería, placa base, almacenamiento, puertos y sistema de refrigeración de forma conjunta, porque muchos síntomas —un apagado repentino, un equipo que no arranca, una pantalla que se queda en negro— pueden tener más de una causa posible. Solo después de identificar el origen real de la avería te explicamos las opciones y el coste, para que decidas con la información completa.</p>
+    <p>Si tu Mac ha tenido contacto con líquido o simplemente te preocupa qué pasará con tus archivos, fotografías o documentos de trabajo si el equipo no enciende, dínoslo desde el primer momento: es habitual que un Mac que no arranca conserve la información intacta, y evitar seguir forzando el equipo suele ser la mejor forma de no complicar la situación mientras lo revisamos.</p>
+  </div>
+</div>
+</section>
+
 <section id="contacto">
 <div class="wrap contact-grid">
   <div>
@@ -276,7 +299,7 @@ createChat({
  const apply=()=>{
    const root=document.querySelector('#n8n-chat'); if(!root)return;
    const t=root.querySelector('.chat-window-toggle,[class*="chat-window-toggle"]');
-   const w=root.querySelector('.chat-window,[class*="chat-window"]');
+   const w=root.querySelector('.chat-window,[class*="chat-window"]:not([class*="toggle"])');
    const mobile=matchMedia('(max-width:600px)').matches;
 
    if(t){
@@ -284,6 +307,7 @@ createChat({
      t.style.setProperty('right',mobile?'16px':'22px','important');
      t.style.setProperty('bottom','96px','important');
      t.style.setProperty('z-index','10060','important');
+     t.style.setProperty('border','1px solid #fff','important');
    }
 
    if(w){
