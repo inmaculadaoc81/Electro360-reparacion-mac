@@ -48,7 +48,35 @@ CONTACT_EMAIL=soporte@kelatos.com
 El correo no aparece visible en la web; solo se utiliza en /api/contacto.
 
 Google Analytics:
-No se proporcionó código para esta web; no se ha añadido ninguno.
+G-PZQR516LKV
+
+HISTORIAL: el repositorio era multipágina (12 páginas /servicios/ de
+averías Mac) y se convirtió a one-page; esas páginas fueron
+eliminadas en commits anteriores. Como ya no existen en el sitemap
+actual, se ha añadido middleware.mjs para redirigir (301) cualquier
+URL antigua a la home, evitando 404 en enlaces indexados o backlinks
+antiguos. Excluye /api/* y cualquier ruta con extensión de archivo.
+Se añadió "@vercel/functions": "^2.0.3" a package.json como
+dependencia de esta función.
+
+REVISIÓN ADICIONAL (esta pasada):
+- Ya estaba bien: banner de cookies, schema.org (ya usaba
+  correctamente el teléfono de la caja de información,
+  +34 919 29 80 50, no el de los botones), sección SEO "Guía Mac",
+  menú móvil, borde blanco del chat, api/contacto.js con SMTP +
+  nodemailer. No se ha modificado ninguno de estos, ni ningún número
+  de teléfono.
+- Google Analytics: no existía. Añadido G-PZQR516LKV.
+- Meta robots: no existía. Añadido.
+- .navcall: ya tenía white-space:nowrap en CSS, pero el texto seguía
+  siendo largo ("Atención Telefónica 24 horas 365 días") y deformaba
+  la píldora. Acortado a solo el número (mismo número de los botones,
+  +34 914 46 85 03).
+- H1 de portada reescrito, corto, directo y totalmente afirmativo
+  (sin interrogación ni condicionales), incluye la marca: "Tu Mac no
+  funciona. Aquí lo revisamos con garantías." Tamaño del H1 aumentado:
+  clamp(38-56px) → clamp(46-74px) en escritorio, 40px → 48px en
+  móvil.
 
 REVISIÓN (fixes estándar aplicados):
 - Menú móvil: no existía botón de menú en móvil (.links se ocultaba a
