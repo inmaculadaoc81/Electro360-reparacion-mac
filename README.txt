@@ -104,4 +104,37 @@ REVISIÓN ADICIONAL (a petición del cliente, regla general de la familia):
   .hero-tag) que sobresalía y se solapaba visualmente con la caja de
   información en anchos de tablet/escritorio medio (detectado con
   captura en vivo en AcerTech). Regla para toda la familia: no volver
-  a añadir este tipo de elemento decorativo.
+  a añadir este tipo de elemento decorativo. (La regla CSS .hero-chip
+  se deja intacta, sin uso, según práctica habitual de la familia.)
+
+REVISIÓN ADICIONAL (checklist unificado de la familia, a petición del cliente):
+- H1 repetía la plantilla "no funciona" ("Tu Mac no funciona. Aquí lo
+  revisamos con garantías."). Reescrito, incluye la marca: "Repara tu
+  Mac con diagnóstico gratis y garantía." (8 palabras).
+- BUG REAL — dos textos decorativos gigantes sin ninguna reducción de
+  tamaño en tablet/móvil: ".models::after" ("ELECTRO 360", 145px) y
+  ".data-art::before" ("TUS DATOS", 84px). Añadida reducción en
+  tablet (90px/58px) y móvil (50px/38px). El badge legible
+  ".data-art::after" ("ARCHIVOS · FOTOS · TRABAJO · COPIAS") no es un
+  watermark, no se ha tocado.
+- BUG REAL — el botón CTA de teléfono no tenía icono, a diferencia del
+  de WhatsApp. Añadido (verificado con cuidado el cierre de las
+  etiquetas </a>: 27 aperturas / 27 cierres).
+- BUG REAL — la casilla de política de privacidad existía pero el
+  texto no enlazaba a ningún sitio. Añadido el enlace estándar de la
+  familia a https://kelatos.com/privacy-policy/, resaltado en azul.
+- BUG REAL — a pesar de que el README original decía "Aviso de
+  servicio técnico independiente" como funcionalidad incluida, en el
+  HTML solo existía un texto de independencia dentro del hero
+  (.independent), no la franja prominente y estandarizada debajo del
+  menú que usa el resto de la familia. Añadida esa franja
+  (.disclaimer-bar) sin quitar el texto del hero, que sigue aportando
+  contexto ahí. Verificado antes que .header no usa display:flex
+  directamente.
+- Añadido "Sábados, domingos y días festivos estamos cerrados" debajo
+  del horario.
+- Verificado sin bugs: no hay ninguna etiqueta rotada tipo hero-chip
+  en el HTML (ya eliminada en el barrido anterior); Cal.com ya estaba
+  presente; schema.org ya usaba correctamente el teléfono de la caja
+  de información; formulario correctamente conectado a
+  /api/contacto.
